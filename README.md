@@ -32,7 +32,6 @@ An ensemble learning model that combines multiple decision trees to improve clas
 - Random Forest with SMOTE
 SMOTE (Synthetic Minority Over-sampling Technique) is applied to balance the dataset and improve fraud recall.
 
-
 # Results Summary
 - Logistic Regression
 Lower recall for fraud cases and misses a significant number of fraud transactions.
@@ -54,3 +53,5 @@ fraud_rf_model.pkl
 
 # Conclusion
 This project demonstrates how ensemble learning and data balancing techniques can improve performance on imbalanced datasets. Random Forest with SMOTE provides the best trade-off between detecting fraudulent transactions and minimizing false alarms, making it suitable for real-world financial applications.
+
+## Credit card fraud detection using Random Forest for Task 9 of the AI & ML Internship at Elevate Labs. Dataset not included due to GitHub’s 125 MB file size limit.
